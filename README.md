@@ -1,19 +1,4 @@
-# Awesome Log4Shell [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
-A curated list of awesome links related to the [Log4Shell](https://security.snyk.io/vuln/SNYK-JAVA-ORGAPACHELOGGINGLOG4J-2314720) vulnerability.
-
-
-## Contents
-
-- [Explanation](#explanation)
-- [Videos](#videos)
-- [Vulnerable Software](#vulnerable-software)
-- [Detection & Remediation](#detection--remediation)
-- [Articles](#articles)
-- [Twitter Discussions](#twitter-discussions)
-- [Examples & Proofs of Concept](#examples--proofs-of-concept)
-- [Memes](#memes)
-- [Contribute](#contribute)
+[Contribute](#contribute)
 
 ## Explanation
 - [MITRE CVE](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44228) - Official CVE page from MITRE.
